@@ -1,0 +1,114 @@
+﻿<ion-content [fullscreen]="true">
+  <div class="phone">
+    <div class="header">
+      <div class="logo-text">
+        KAINNECT
+        <span class="logo-sub">Excess to Access</span>
+      </div>
+    </div>
+
+    <div class="donation-screen">
+      <form class="form-card" (submit)="postDonation($event)">
+        <div class="form-title">Post a Food Donation</div>
+
+        <div class="label">Food Type</div>
+        <div class="food-options">
+          <button
+            type="button"
+            class="option-btn"
+            [class.active]="selectedFoodType === 'Cooked meals'"
+            (click)="setFoodType('Cooked meals')"
+          >
+            Cooked meals
+          </button>
+          <button
+            type="button"
+            class="option-btn"
+            [class.active]="selectedFoodType === 'Raw goods'"
+            (click)="setFoodType('Raw goods')"
+          >
+            Raw goods
+          </button>
+          <button
+            type="button"
+            class="option-btn"
+            [class.active]="selectedFoodType === 'Packed food'"
+            (click)="setFoodType('Packed food')"
+          >
+            Packed food
+          </button>
+          <button
+            type="button"
+            class="option-btn"
+            [class.active]="selectedFoodType === 'Bakery'"
+            (click)="setFoodType('Bakery')"
+          >
+            Bakery
+          </button>
+        </div>
+
+        <div class="label">Description</div>
+        <textarea name="description" [(ngModel)]="description" required></textarea>
+
+        <div class="qty-exp-row">
+          <div class="qty-box">
+            <div class="label">Quantity</div>
+            <div class="qty-control">
+              <button type="button" class="circle-btn" (click)="changeQty(-1)">-</button>
+              <input class="qty-number" [value]="quantity" readonly />
+              <button type="button" class="circle-btn" (click)="changeQty(1)">+</button>
+            </div>
+          </div>
+
+          <div class="exp-box">
+            <div class="label">Expiry / Best Before</div>
+            <input type="text" name="expiry" [(ngModel)]="expiry" required />
+          </div>
+        </div>
+
+        <div class="label">Pickup Schedule</div>
+        <div class="schedule-row">
+          <div class="date-box">
+            <span>Date</span>
+            <input
+              type="date"
+              name="pickupDate"
+              [(ngModel)]="pickupDate"
+              [min]="todayMin"
+              required
+            />
+          </div>
+          <div class="date-box">
+            <span>Time</span>
+            <input
+              type="time"
+              name="pickupTime"
+              [(ngModel)]="pickupTime"
+              required
+            />
+          </div>
+        </div>
+
+        <div class="label">Pickup Address</div>
+        <input type="text" name="pickupAddress" [(ngModel)]="pickupAddress" required />
+
+        <button class="post-btn" type="button" (click)="postDonation($event)">Post Donation</button>
+      </form>
+    </div>
+
+    <nav class="bottom-nav">
+      <a class="nav-item" routerLink="/donor-dashboard">
+        <img src="assets/Home.png" alt="Home" class="nav-logo" />
+        <span>Home</span>
+      </a>
+      <a class="nav-item" routerLink="/donor-chat">
+        <img src="assets/Chat.png" alt="Chat" class="nav-logo" />
+        <span>Chat</span>
+      </a>
+      <a class="nav-item" routerLink="/donor-profile">
+        <img src="assets/Profile.png" alt="Profile" class="nav-logo" />
+        <span>Profile</span>
+      </a>
+    </nav>
+  </div>
+</ion-content>

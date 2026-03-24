@@ -1,0 +1,72 @@
+<ion-content [fullscreen]="true">
+  <div class="phone">
+    <div class="top-banner">
+      <h1>KAINNECT</h1>
+      <p>Excess to Access</p>
+    </div>
+
+    <form class="card" (submit)="onSubmit($event)">
+      <div class="title-row">
+        <div class="title">Register as Donor</div>
+        <button class="title-back" type="button" routerLink="/home">Back</button>
+      </div>
+
+      <div class="field">
+        <label for="companyName">Company name</label>
+        <input id="companyName" name="companyName" type="text" required />
+      </div>
+
+      <div class="row">
+        <div class="field">
+          <label for="industry">Industry</label>
+          <input id="industry" name="industry" type="text" required />
+        </div>
+
+        <div class="field">
+          <label for="companySize">Company size</label>
+          <input id="companySize" name="companySize" type="text" required />
+        </div>
+      </div>
+
+      <div class="field">
+        <label for="address">Address / Location</label>
+        <input id="address" name="address" type="text" required />
+      </div>
+
+      <div class="help-title">I am offering assistance in:</div>
+      <div class="help-options">
+        <label class="pill">
+          <input type="radio" name="assistType" value="Food" required />
+          <span>&#127991; Food</span>
+        </label>
+
+        <label class="pill">
+          <input type="radio" name="assistType" value="Job" />
+          <span>&#127968; Job</span>
+        </label>
+
+        <label class="pill">
+          <input type="radio" name="assistType" value="Both" />
+          <span>&#129309; Both</span>
+        </label>
+      </div>
+
+      <div class="field">
+        <label for="contactPerson">Contact Person</label>
+        <input id="contactPerson" name="contactPerson" type="text" required />
+      </div>
+
+      <div class="field">
+        <label for="phone">Phone Number</label>
+        <input id="phone" name="phone" type="tel" required />
+      </div>
+
+      <div class="field">
+        <label for="email">Email</label>
+        <input id="email" name="email" type="email" required />
+      </div>
+
+      <button type="submit" class="continue-btn">Sign Up</button>
+    </form>
+  </div>
+</ion-content>

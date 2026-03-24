@@ -1,0 +1,36 @@
+<ion-content [fullscreen]="true">
+  <div class="home-wrapper">
+    <section class="hero-section">
+      <img src="assets/Logo.png" alt="KainNect logo" class="hero-logo" />
+      <p class="hero-tagline">
+        Match companies with users or organizations that can receive or
+        store their excess food waste.
+      </p>
+    </section>
+
+    <section class="choice-section">
+      <h1>I am a...</h1>
+
+      <div class="card-grid">
+        <button class="role-card role-button" type="button" (click)="goToSignupRecipient()">
+          <img src="assets/Recipient.png" alt="Recipient" class="role-icon" />
+          <h2>Recipient</h2>
+          <p>I need food or job assistance</p>
+        </button>
+
+        <button class="role-card role-button" type="button" (click)="goToSignupDonor()">
+          <div class="donor-icon-box">
+            <span>&#127873;</span>
+          </div>
+          <h2>Donor</h2>
+          <p>I want to give excess food or hire employees.</p>
+        </button>
+      </div>
+
+      <p class="login-text">
+        Already Have an Account?
+        <a href="#" aria-label="Log in" (click)="goToLogin(); $event.preventDefault()">Log In</a>
+      </p>
+    </section>
+  </div>
+</ion-content>

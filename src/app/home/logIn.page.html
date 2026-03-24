@@ -1,0 +1,42 @@
+<ion-content [fullscreen]="true">
+  <div class="phone">
+    <div class="top-banner">
+      <h1>KAINNECT</h1>
+      <p>Excess to Access</p>
+    </div>
+
+    <form class="card" (submit)="login($event)">
+      <h2>Login</h2>
+
+      <div class="role-switch" role="radiogroup" aria-label="Account type">
+        <input id="roleRecipient" type="radio" name="accountType" value="recipient" checked />
+        <label for="roleRecipient">Recipient</label>
+
+        <input id="roleDonor" type="radio" name="accountType" value="donor" />
+        <label for="roleDonor">Donor</label>
+      </div>
+
+      <div class="field">
+        <label for="loginId">Email or Phone Number:</label>
+        <input id="loginId" name="loginId" type="text" required />
+      </div>
+
+      <div class="field">
+        <label for="password">Password</label>
+        <div class="password-wrap">
+          <input id="password" name="password" type="password" required />
+          <button type="button" class="eye-btn" aria-label="Show password">
+            <ion-icon name="eye-off-outline"></ion-icon>
+          </button>
+        </div>
+      </div>
+
+      <button type="submit" class="login-btn">Log In</button>
+
+      <p class="signup-text">
+        Don't have an account?
+        <a routerLink="/signup-recipient">Click here</a>
+      </p>
+    </form>
+  </div>
+</ion-content>

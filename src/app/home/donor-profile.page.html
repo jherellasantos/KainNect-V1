@@ -1,0 +1,50 @@
+<ion-content [fullscreen]="true">
+  <div class="phone">
+    <div class="profile-hero">
+      <div class="profile-pic">{{ initials }}</div>
+      <div class="profile-name">{{ profile.companyName }}</div>
+      <div class="profile-sub">{{ profile.address }} | {{ profile.status }}</div>
+    </div>
+
+    <div class="profile-body">
+      <section class="profile-section">
+        <div class="section-label">Company Details</div>
+        <div class="profile-row"><span>Company Name</span><span>{{ profile.companyName }}</span></div>
+        <div class="profile-row"><span>Industry</span><span>{{ profile.industry }}</span></div>
+        <div class="profile-row"><span>Company Size</span><span>{{ profile.companySize }}</span></div>
+        <div class="profile-row"><span>Location</span><span>{{ profile.address }}</span></div>
+        <div class="profile-row">
+          <span>Offering Assistance</span>
+          <span>{{ profile.assistType }}</span>
+        </div>
+      </section>
+
+      <section class="profile-section">
+        <div class="section-label">Contact Details</div>
+        <div class="profile-row"><span>Contact Person</span><span>{{ profile.contactPerson }}</span></div>
+        <div class="profile-row"><span>Phone Number</span><span>{{ profile.phone }}</span></div>
+        <div class="profile-row"><span>Email</span><span>{{ profile.email }}</span></div>
+      </section>
+
+      <button class="logout-btn" type="button" routerLink="/home">Log Out</button>
+    </div>
+
+    <nav class="bottom-nav">
+      <a class="nav-item" routerLink="/donor-dashboard"
+        ><img class="nav-icon" src="assets/Home.png" alt="Home" /><span class="nav-label"
+          >Home</span
+        ></a
+      >
+      <a class="nav-item" routerLink="/donor-chat"
+        ><img class="nav-icon" src="assets/Chat.png" alt="Chat" /><span class="nav-label"
+          >Chat</span
+        ></a
+      >
+      <a class="nav-item active" routerLink="/donor-profile"
+        ><img class="nav-icon" src="assets/Profile.png" alt="Profile" /><span class="nav-label"
+          >Profile</span
+        ></a
+      >
+    </nav>
+  </div>
+</ion-content>

@@ -1,0 +1,193 @@
+﻿ion-content {
+  --background: #e9e9e9;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+.phone {
+  width: 100%;
+  max-width: 390px;
+  min-height: 100%;
+  background: #f7f3ec;
+  position: relative;
+  overflow: hidden;
+  margin: 0 auto;
+  padding-bottom: 74px;
+}
+
+.header {
+  background: #255f24;
+  padding: 14px 10px 12px;
+  text-align: center;
+}
+
+.logo-text {
+  color: #b7c6ae;
+  font-weight: 700;
+  letter-spacing: 2px;
+  font-size: 16px;
+  line-height: 1.1;
+}
+
+.logo-sub {
+  display: block;
+  font-size: 10px;
+  font-weight: 400;
+  letter-spacing: 1px;
+  margin-top: 2px;
+}
+
+.donation-screen {
+  background: #f3f0eb;
+  padding: 14px;
+}
+
+.form-card {
+  background: #cde2c8;
+  border-radius: 18px;
+  padding: 20px 12px 18px;
+  margin-top: 12px;
+}
+
+.form-title {
+  text-align: center;
+  font-size: 16px;
+  font-weight: 700;
+  margin-bottom: 14px;
+  color: #111;
+}
+
+.label {
+  font-size: 11px;
+  font-weight: 700;
+  margin-bottom: 7px;
+  color: #111;
+}
+
+.food-options {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px 12px;
+  margin-bottom: 14px;
+}
+
+.option-btn {
+  border: none;
+  border-radius: 16px;
+  padding: 10px 6px;
+  font-size: 11px;
+  font-weight: 700;
+  background: #f7f7f7;
+}
+
+.option-btn.active {
+  background: #34c84a;
+  color: #0b2d0c;
+}
+
+textarea,
+input[type='text'],
+input[type='date'],
+input[type='time'] {
+  width: 100%;
+  border: none;
+  border-radius: 10px;
+  background: #f4f4f4;
+  padding: 10px;
+  font-size: 12px;
+  outline: none;
+}
+
+textarea {
+  height: 60px;
+  resize: none;
+  margin-bottom: 14px;
+}
+
+.qty-exp-row,
+.schedule-row {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 14px;
+}
+
+.date-box span {
+  display: block;
+  font-size: 10px;
+  font-weight: 700;
+  color: #333;
+  margin-bottom: 4px;
+}
+
+.qty-box,
+.exp-box {
+  flex: 1;
+}
+
+.qty-control {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.circle-btn {
+  width: 26px;
+  height: 26px;
+  border: none;
+  border-radius: 50%;
+  font-size: 18px;
+  font-weight: 700;
+  background: #f4f4f4;
+}
+
+.qty-number {
+  width: 36px;
+  text-align: center;
+  border: none;
+  border-radius: 8px;
+  background: #f4f4f4;
+  padding: 6px 0;
+  font-size: 13px;
+  outline: none;
+}
+
+.post-btn {
+  display: block;
+  margin: 10px auto 0;
+  border: none;
+  background: #31c94d;
+  color: #fff;
+  font-weight: 700;
+  font-size: 14px;
+  padding: 10px 24px;
+  border-radius: 20px;
+}
+
+.bottom-nav {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: #f3f0e9;
+  border-top: 1px solid #ddd;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  padding: 8px 6px 10px;
+}
+
+.nav-item {
+  text-align: center;
+  font-size: 12px;
+  color: #222;
+  text-decoration: none;
+}
+
+.nav-logo {
+  width: 28px;
+  height: 28px;
+  object-fit: contain;
+  display: block;
+  margin: 0 auto 2px;
+}

@@ -1,0 +1,30 @@
+<ion-content [fullscreen]="true">
+  <div class="phone">
+    <div class="page-header">
+      <h2>Food Match</h2>
+      <span style="font-size:11px;color:#a8c9a3;font-weight:700;">0/3 today</span>
+    </div>
+
+    <div class="page">
+      <div class="match-tabs"><button class="match-tab active" type="button">Companies</button><button class="match-tab" type="button">My Matches</button></div>
+
+      <article class="company-card">
+        <div class="company-card-header"><div class="company-logo">CS</div><div><div class="company-name">Catering Services PH</div><div class="company-loc">Sampaloc, Manila</div></div></div>
+        <div class="job-tags"><span class="tag">Packed Lunch Sets</span><span class="tag">20 pcs</span></div>
+        <button class="match-btn" type="button">Match with this Company</button>
+      </article>
+
+      <article class="company-card">
+        <div class="company-card-header"><div class="company-logo" style="background:#e07850;">LB</div><div><div class="company-name">Lutong Bahay Restaurant</div><div class="company-loc">Quiapo, Manila</div></div></div>
+        <div class="job-tags"><span class="tag">Pork Sinigang</span><span class="tag">8 servings</span></div>
+        <button class="match-btn" type="button">Match with this Company</button>
+      </article>
+    </div>
+
+    <nav class="bottom-nav">
+      <a class="nav-item" routerLink="/recipient-home"><img class="nav-icon" src="assets/Home.png" alt="Home" /><span class="nav-label">Home</span></a>
+      <a class="nav-item" routerLink="/recipient-chat"><img class="nav-icon" src="assets/Chat.png" alt="Chat" /><span class="nav-label">Chat</span></a>
+      <a class="nav-item" routerLink="/recipient-profile"><img class="nav-icon" src="assets/Profile.png" alt="Profile" /><span class="nav-label">Profile</span></a>
+    </nav>
+  </div>
+</ion-content>

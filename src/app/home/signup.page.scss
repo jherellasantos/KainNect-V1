@@ -1,0 +1,257 @@
+ion-content {
+  --background: #e8e5e0;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+.phone {
+  width: 100%;
+  max-width: 390px;
+  min-height: 100%;
+  margin: 0 auto;
+  padding: 14px 6px 6px;
+  background: #e8e5e0;
+}
+
+.page-title {
+  font-size: 16px;
+  color: #b7b7b7;
+  margin-bottom: 14px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.top-banner {
+  background: #2c6227;
+  color: #d6f0cc;
+  text-align: center;
+  padding: 14px 12px 12px;
+  margin-bottom: 28px;
+}
+
+.top-banner h1 {
+  font-size: 18px;
+  letter-spacing: 2px;
+  font-weight: 500;
+  margin: 0;
+}
+
+.top-banner p {
+  font-size: 11px;
+  color: #eef7e8;
+  margin-top: 2px;
+  letter-spacing: 0.3px;
+}
+
+.card {
+  width: calc(100% - 24px);
+  margin: 0 auto;
+  background: #cfe5cf;
+  border-radius: 18px;
+  padding: 14px 12px 18px;
+}
+
+.step {
+  font-size: 11px;
+  font-weight: 700;
+  color: #222;
+  margin-bottom: 4px;
+}
+
+.title {
+  text-align: center;
+  font-size: 16px;
+  font-weight: 800;
+  margin-bottom: 14px;
+  color: #111;
+}
+
+.title-row {
+  position: relative;
+}
+
+.title-row .title {
+  margin-bottom: 14px;
+}
+
+.title-back {
+  position: absolute;
+  right: 0;
+  top: -1px;
+  border: 1px solid #7aa57b;
+  background: #e9f3e8;
+  color: #1f6f2f;
+  border-radius: 999px;
+  font-size: 12px;
+  font-weight: 700;
+  padding: 7px 14px;
+}
+
+.row {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 10px;
+}
+
+.field {
+  flex: 1;
+  margin-bottom: 10px;
+}
+
+label {
+  display: block;
+  font-size: 10px;
+  color: #222;
+  margin-bottom: 6px;
+}
+
+input[type='text'],
+input[type='tel'],
+input[type='email'],
+input[type='number'],
+input[type='password'] {
+  width: 100%;
+  border: none;
+  outline: none;
+  background: #efefef;
+  border-radius: 11px;
+  padding: 12px;
+  font-size: 13px;
+  color: #111;
+}
+
+.help-title,
+.family-title {
+  font-size: 10px;
+  color: #222;
+  margin-bottom: 8px;
+}
+
+.help-options {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+  margin-bottom: 14px;
+}
+
+.pill {
+  position: relative;
+}
+
+.pill input {
+  display: none;
+}
+
+.pill span {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 3px;
+  padding: 6px 11px;
+  background: #f7f7f7;
+  border-radius: 999px;
+  font-size: 11px;
+  color: #444;
+  cursor: pointer;
+  border: 1px solid transparent;
+  transition: 0.2s ease;
+}
+
+.pill input:checked + span {
+  background: #ffffff;
+  border-color: #43c95b;
+  color: #1f6f2f;
+  font-weight: 700;
+}
+
+.stepper-wrap {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 18px;
+}
+
+.stepper-btn,
+.count-box {
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: none;
+  font-size: 20px;
+  line-height: 1;
+}
+
+.stepper-btn {
+  background: #ffffff;
+  color: #333;
+  cursor: pointer;
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.08);
+}
+
+.count-box {
+  background: #ffffff;
+  font-size: 14px;
+  font-weight: 700;
+  color: #333;
+}
+
+.continue-btn {
+  width: 100%;
+  max-width: 132px;
+  display: block;
+  margin: 0 auto;
+  border: none;
+  background: linear-gradient(180deg, #45da63 0%, #2db94a 100%);
+  color: white;
+  padding: 11px 18px;
+  border-radius: 999px;
+  font-size: 16px;
+  letter-spacing: 0.2px;
+  cursor: pointer;
+  font-weight: 700;
+  box-shadow: 0 6px 14px rgba(45, 185, 74, 0.28);
+  transition: transform 0.15s ease, box-shadow 0.2s ease, filter 0.2s ease;
+}
+
+.continue-btn:hover {
+  filter: brightness(0.98);
+  box-shadow: 0 8px 16px rgba(45, 185, 74, 0.32);
+}
+
+.continue-btn:active {
+  transform: translateY(1px);
+}
+
+.continue-btn:focus-visible {
+  outline: 2px solid #1f6f2f;
+  outline-offset: 2px;
+}
+
+.checkbox-wrap {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin: 10px 0 16px;
+  font-size: 10px;
+  color: #222;
+  font-weight: 600;
+}
+
+.checkbox-wrap input {
+  width: 13px;
+  height: 13px;
+  accent-color: #36d057;
+}
+
+.bottom-line {
+  width: 35px;
+  height: 1px;
+  background: #777;
+  margin: 70px auto 0;
+}

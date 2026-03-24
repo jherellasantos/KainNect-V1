@@ -1,0 +1,104 @@
+<ion-content [fullscreen]="true">
+  <div class="phone">
+    <div class="header">
+      <div class="logo">
+        KAINNECT
+        <span>Excess to Access</span>
+      </div>
+    </div>
+
+    <div class="form-screen">
+      <form class="form-card" (submit)="postJob($event)">
+        <div class="form-title">Post a Job Offering</div>
+
+        <div class="label">Job Title</div>
+        <input type="text" class="input-box" name="jobTitle" [(ngModel)]="jobTitle" required />
+
+        <div class="label">Job Type</div>
+        <div class="job-type-row">
+          <button
+            type="button"
+            class="job-type-btn"
+            [class.active]="selectedJobType === 'Full-time'"
+            (click)="setJobType('Full-time')"
+          >
+            Full-time
+          </button>
+          <button
+            type="button"
+            class="job-type-btn"
+            [class.active]="selectedJobType === 'Part-time'"
+            (click)="setJobType('Part-time')"
+          >
+            Part-time
+          </button>
+        </div>
+
+        <div class="wage-slot-row">
+          <div class="wage-box">
+            <div class="label">Daily Wage</div>
+            <input
+              type="text"
+              class="input-box"
+              style="margin-bottom: 0"
+              name="dailyWage"
+              [(ngModel)]="dailyWage"
+              required
+            />
+          </div>
+
+          <div class="slots-box">
+            <div class="label">Slots Available</div>
+            <div class="slot-control">
+              <button type="button" class="circle-btn" (click)="changeSlots(-1)">-</button>
+              <input type="text" class="slot-number" [value]="slots" readonly />
+              <button type="button" class="circle-btn" (click)="changeSlots(1)">+</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="label" style="margin-top: 14px">Job Description</div>
+        <textarea name="description" [(ngModel)]="description" required></textarea>
+
+        <div class="requirements">
+          <div class="label">Requirements</div>
+          <div class="tag-row">
+            <button type="button" class="tag">No exp. needed</button>
+            <button type="button" class="tag">18+ yrs old</button>
+            <button type="button" class="add-more">+ Add more</button>
+          </div>
+        </div>
+
+        <div class="label">Work Location</div>
+        <input type="text" class="input-box" name="workLocation" [(ngModel)]="workLocation" required />
+
+        <div class="label">Application Deadline</div>
+        <input
+          type="date"
+          name="deadline"
+          class="date-box"
+          [(ngModel)]="deadline"
+          [min]="todayMin"
+          required
+        />
+
+        <button class="submit-btn" type="button" (click)="postJob($event)">Post Job</button>
+      </form>
+    </div>
+
+    <nav class="bottom-nav">
+      <a class="nav-item" routerLink="/donor-dashboard">
+        <img src="assets/Home.png" alt="Home" class="nav-logo" />
+        <span>Home</span>
+      </a>
+      <a class="nav-item" routerLink="/donor-chat">
+        <img src="assets/Chat.png" alt="Chat" class="nav-logo" />
+        <span>Chat</span>
+      </a>
+      <a class="nav-item" routerLink="/donor-profile">
+        <img src="assets/Profile.png" alt="Profile" class="nav-logo" />
+        <span>Profile</span>
+      </a>
+    </nav>
+  </div>
+</ion-content>

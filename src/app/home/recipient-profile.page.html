@@ -1,0 +1,110 @@
+﻿<ion-content [fullscreen]="true">
+  <div class="phone">
+    <div class="profile-hero">
+      <div class="profile-pic">{{ initials }}</div>
+      <div style="font-size: 18px; font-weight: 900">{{ fullName }}</div>
+      <div style="font-size: 12px; opacity: 0.7; margin-top: 2px">
+        {{ profile.address }} | {{ profile.status }}
+      </div>
+    </div>
+
+    <div class="profile-body">
+      <section class="profile-section">
+        <div
+          style="
+            font-size: 12px;
+            font-weight: 800;
+            color: #3d7a35;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+            margin-bottom: 10px;
+          "
+        >
+          Account Info
+        </div>
+        <div class="profile-row"><span>Name</span><span>{{ fullName }}</span></div>
+        <div class="profile-row"><span>Email</span><span>{{ profile.email }}</span></div>
+        <div class="profile-row"><span>Phone</span><span>{{ profile.phone }}</span></div>
+        <div class="profile-row"><span>Location</span><span>{{ profile.address }}</span></div>
+        <div class="profile-row"><span>Need Help With</span><span>{{ profile.helpType }}</span></div>
+        <div class="profile-row"><span>Family Members</span><span>{{ profile.familyCount }}</span></div>
+        <div class="profile-row"><span>Status</span><span style="color: #2e7d32">{{ profile.status }}</span></div>
+      </section>
+
+      <section class="profile-section">
+        <div
+          style="
+            font-size: 12px;
+            font-weight: 800;
+            color: #3d7a35;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+            margin-bottom: 10px;
+          "
+        >
+          My Activity
+        </div>
+        <div class="profile-row"><span>Matches</span><span>3</span></div>
+        <div class="profile-row"><span>Meals received</span><span>12</span></div>
+        <div class="profile-row"><span>Job leads</span><span>1</span></div>
+        <div class="profile-row"><span>Member since</span><span>{{ profile.memberSince }}</span></div>
+      </section>
+
+      <section class="profile-section">
+        <div
+          style="
+            font-size: 12px;
+            font-weight: 800;
+            color: #3d7a35;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+            margin-bottom: 10px;
+          "
+        >
+          Resume
+        </div>
+
+        <div class="profile-row">
+          <span>Job Type</span>
+          <span>{{ resume?.jobType || 'Not set' }}</span>
+        </div>
+        <div class="profile-row">
+          <span>Role Preferences</span>
+          <span>{{ resume?.roles?.join(', ') || 'Not set' }}</span>
+        </div>
+        <div class="profile-row">
+          <span>Skills</span>
+          <span>{{ resume?.skills || 'Not set' }}</span>
+        </div>
+        <div class="profile-row">
+          <span>Food Experience</span>
+          <span>{{ resume?.foodExperience || 'Not set' }}</span>
+        </div>
+        <div class="profile-row">
+          <span>Work Experience</span>
+          <span>{{ resume?.workExperience || 'Not set' }}</span>
+        </div>
+      </section>
+
+      <button class="logout-btn" type="button" routerLink="/home">Log Out</button>
+    </div>
+
+    <nav class="bottom-nav">
+      <a class="nav-item" routerLink="/recipient-home"
+        ><img class="nav-icon" src="assets/Home.png" alt="Home" /><span class="nav-label"
+          >Home</span
+        ></a
+      >
+      <a class="nav-item" routerLink="/recipient-chat"
+        ><img class="nav-icon" src="assets/Chat.png" alt="Chat" /><span class="nav-label"
+          >Chat</span
+        ></a
+      >
+      <a class="nav-item active" routerLink="/recipient-profile"
+        ><img class="nav-icon" src="assets/Profile.png" alt="Profile" /><span class="nav-label"
+          >Profile</span
+        ></a
+      >
+    </nav>
+  </div>
+</ion-content>
